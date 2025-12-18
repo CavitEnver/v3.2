@@ -1,0 +1,895 @@
+#EXTM3U
+
+##########Azerbaycan#######
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/57/AzTV_Logo_2019.svg" group-title="Azerbaycan",Az TV (1080p)
+https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://www.hdtvlertv.net/media/images/tvlogo/medeniyettv-hdtvlertv-canlitvkanal-lbqq.png" group-title="Azerbaycan",Medeniyyet Tv (480p)
+https://str2.yodacdn.net/medeniyyettele/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Azad_Azerbaycan_TV_logosu.png" group-title="Azerbaycan",Azad Azerbaycan (720p)
+https://stream.atv.az/WebRTCAppEE/streams/780339739845112514894920_adaptive.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/9/9a/ARB_Media_Qrup.png" group-title="Azerbaycan",ARB (1080p)
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/ARB_24_logo2.png" group-title="Azerbaycan",ARB 24(480p)
+http://146.59.93.251/11440/index.m3u8?token=74F13A6D9308
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/ARB_24_logo2.png" group-title="Azerbaycan",ARB 24(480p)
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/55/CBC_Azerbaijan_Logo.png" group-title="Azerbaycan",CBC Az
+http://gr.seetv.cc/play/414/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/X%C9%99z%C9%99r_TV_loqosu_%282023%29.png" group-title="Azerbaycan",Xezer Tv(480p)
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/X%C9%99z%C9%99r_TV_loqosu_%282023%29.png" group-title="Azerbaycan",Xezer Tv
+http://gr.seetv.cc/play/440/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://itv.az/assets/images/itv-logo.png" group-title="Azerbaycan",Ictimai Tv (480p)
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 tvg-logo="https://itv.az/assets/images/itv-logo.png" group-title="Azerbaycan",Ictimai Tv (480p)
+http://str.yodacdn.net/ictimaitele/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Space_TV_loqosu_%282025%29.png/250px-Space_TV_loqosu_%282025%29.png" group-title="Azerbaycan",Space TV (1080p)
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Space_TV_loqosu_%282025%29.png/250px-Space_TV_loqosu_%282025%29.png" group-title="Azerbaycan",Space TV (1080p)
+http://str.yodacdn.net/space/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Baku_TV_%282018%29.png" group-title="Azerbaycan",BAKU Tv(1080p)
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/86/Alvin_Channel_TV_-_AZE.png" group-title="Azerbaycan",Alvin Tv(720p)
+https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/f/f0/Photo_apa_tv.jpg/revision/latest?cb=20161215191155&path-prefix=ru" group-title="Azerbaycan",APA Tv SD
+http://rtmp.apa.tv/@pagroup!23.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/EL_TV_loqosu_%282020%29.png/250px-EL_TV_loqosu_%282020%29.png" group-title="Azerbaycan",EL Tv (480p)
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://livetvaz.ru/wp-content/uploads/2023/08/logo-1.png" group-title="Azerbaycan",Live Tv(480p)
+http://146.59.93.251/11450/index.m3u8?token=74F13A6D9308
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/archive/0/04/20200227202418%21CBC_Sport_TV_loqo.png" group-title="Sport",CBC
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F65BX3TKGTCBZQ/2196/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.muz-tv.az/assets/images/logo_white.png" group-title="Azerbaycan",MUZ Tv(480p)
+http://146.59.93.251/11451/index.m3u8?token=74F13A6D9308
+#EXTINF:-1 tvg-logo="https://azstartv.com/images/logo.png" group-title="Azerbaycan",AzStar Tv(1080p)
+http://live.azstartv.com/azstar/azstar_240p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ntv.az/assets/images/logo.png?v=2" group-title="Azerbaycan",Naxcivan Tv(720p)
+https://str2.yodacdn.net/ntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/5/5d/D%C3%BCnya_TV_%282019-h.h.%29.png" group-title="Azerbaycan",Dunya Tv
+http://149.255.152.199/dunya.m3u8?bandwidth=2096&e=1765721656&playlistlength=5&shift=0&sid=coder_53&token=2c7bed65a7037f09ccba31daea901090&user=37076
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/5/5d/D%C3%BCnya_TV_%282019-h.h.%29.png" group-title="Azerbaycan",Dunya Tv
+http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/dunya-tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.discogs.com/3qlGA3aOvZrwQxYA3l0WNpMu3AIgsaeNICJI0Iv721I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MzUz/MjUtMTc0NTkyMjQ1/OC05NzQ5LmpwZWc.jpeg" group-title="Azerbaycan",AzMusic+(1080p)
+https://cdn4.yayin.com.tr/baltvmusic/video.m3u8
+#EXTINF:-1 tvg-logo="https://i.discogs.com/3qlGA3aOvZrwQxYA3l0WNpMu3AIgsaeNICJI0Iv721I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MzUz/MjUtMTc0NTkyMjQ1/OC05NzQ5LmpwZWc.jpeg" group-title="Azerbaycan",AzMusicHit(1080p)
+https://cdn4.yayin.com.tr/musicazhit/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png" group-title="Azerbaycan",KTV Music(720p)
+https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_S_loqosu_%282022%29.png" group-title="Azerbaycan",Kanal S
+
+#EXTINF:-1 tvg-logo="https://acra.gov.az/storage/493/348364.jpg" group-title="Azerbaycan",Kepez Tv(480p)
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Azerbaycan",Sehiyye Tv(480p)
+http://185.32.44.154/sehiyye/mono.m3u8
+#EXTINF:-1 tvg-logo="https://tmb.tv/wp-content/uploads/2025/01/tmbtaz-png.png" group-title="Azerbaycan",TMB Azerbaycan(1080p)
+https://str2.yodacdn.net/tmbaz/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/6/69/Qafqaz_TV_%282017-h.h.%29.png" group-title="Azerbaycan",Qafqaz Tv(720p)
+https://str1.yodacdn.net/qafkaz/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Azerbaycan",Show Plus(1080p)
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Azerbaycan",F Tv(480p)
+https://vsrv1.az-streamingserver.com:3833/live/ofhwiwudlive.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Azerbaycan",Konul Tv(1080p)
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u
+
+########Turkiye#########
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/Tvnet_logo_%282022%29.svg" group-title="Turkiye",TvNet
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/aae0367d-c9ab-45a2-8518-0968cd5d2f55.png" group-title="Turkiye",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/aae0367d-c9ab-45a2-8518-0968cd5d2f55.png" group-title="Turkiye",TRT 1
+http://95.174.71.114/TR-TRT1/index.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/aae0367d-c9ab-45a2-8518-0968cd5d2f55.png" group-title="Turkiye",TRT 1
+https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://logotyp.us/file/trt-2.svg" group-title="Turkiye",TRT 2
+http://gr.seetv.cc/play/6301/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://logotyp.us/file/trt-2.svg" group-title="Turkiye",TRT 2
+https://boncuktv.seni-hinzir.workers.dev/trt2
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/b92d1f4b-55f5-4950-81ae-e4c31cd5e856.png" group-title="Turkiye",TRT Turk
+https://tv-trtturk.medya.trt.com.tr/master_360.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/b92d1f4b-55f5-4950-81ae-e4c31cd5e856.png" group-title="Turkiye",TRT Turk
+https://tv-trtturk.medya.trt.com.tr/master_720.m3u8?checkedby:MyWay
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/ff506778-7000-4a3b-8376-994a8f32058b.png" group-title="Turkiye",ATV
+https://streams.uzunmuhalefet.com/stream/c8758555-8581-4dec-9a46-ebcfaf9ace0a.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/ff506778-7000-4a3b-8376-994a8f32058b.png" group-title="Turkiye",ATV HD
+http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8bd73113-9389-419a-9341-55c3e82469b5.png" group-title="Turkiye",Star Tv
+https://raw.githubusercontent.com/ipstreet312/freeiptv/refs/heads/master/ressources/tur/star.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8bd73113-9389-419a-9341-55c3e82469b5.png" group-title="Turkiye",Star Tv
+http://95.174.71.114:80/TR-STAR/index.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/f49135ae-a8f7-45b4-8762-e3e447215e7d.png" group-title="Turkiye",Kanal D
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_720p.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/f49135ae-a8f7-45b4-8762-e3e447215e7d.png" group-title="Turkiye",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/4a9baf62-fd58-429e-b4b0-10edbd7d1579.png" group-title="Turkiye",Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/4a9baf62-fd58-429e-b4b0-10edbd7d1579.png" group-title="Turkiye",Euro D
+http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/3005c68a-16db-436f-b1b9-1618d8bb05d8.png" group-title="Turkiye",Show Max
+https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tur/shmax.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/3005c68a-16db-436f-b1b9-1618d8bb05d8.png" group-title="Turkiye",Show Max
+http://104.238.23.182/yt1/s/showmax.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/49ce7689-87c7-4a06-80a7-f5cdf9a19481.png" group-title="Turkiye",Show Tv
+https://streams.uzunmuhalefet.com/stream/0ed1c367-312d-4a42-9772-ef257a36b775.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/49ce7689-87c7-4a06-80a7-f5cdf9a19481.png" group-title="Turkiye",Show TV
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8a33c746-0aff-44e0-9f1a-1bb3515de3ad.png" group-title="Turkiye",TV8
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8a33c746-0aff-44e0-9f1a-1bb3515de3ad.png" group-title="Turkiye",TV8
+https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&amp;sid=7uwoyq6usvp2&amp;app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&amp;ce=2
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9af5ca05-f788-4ca3-9fd3-92c89d555c2b.png" group-title="Turkiye",Kanal 7
+https://streams.uzunmuhalefet.com/stream/7c94cb8c-63d1-46df-afac-a299e3910a5a.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9af5ca05-f788-4ca3-9fd3-92c89d555c2b.png" group-title="Turkiye",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9d451286-3aa1-44ca-9936-1a16d8550ed7.png" group-title="Turkiye",Kanal 7 Avrupa
+https://streams.uzunmuhalefet.com/stream/49c9a96d-f9c0-474e-b2f7-5e62bbdd0290.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9d451286-3aa1-44ca-9936-1a16d8550ed7.png" group-title="Turkiye",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/e540b948-8fba-4163-ac65-1d4e8f8bf1bc.png" group-title="Turkiye",NOW TV
+https://streams.uzunmuhalefet.com/stream/f9368c57-16e5-44a2-a559-46377a476b04.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/e540b948-8fba-4163-ac65-1d4e8f8bf1bc.png" group-title="Turkiye",NOW TV
+http://66.160.192.241/foxturk/index.m3u8
+#EXTINF:-1  group-title="Turkiye",KuzeyMax
+https://streams.uzunmuhalefet.com/stream/4542f8b9-5c6c-4ef1-aa87-48c0f991fe73.m3u8
+#EXTINF:-1  group-title="Turkiye",KuzeyMax
+http://75.119.144.48/KUZEYMAXHD_STREAM/index.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9c668bd2-85f6-464d-b366-611e84c6f372.png" group-title="Turkiye",360
+https://streams.uzunmuhalefet.com/stream/90fefbea-4a78-4f02-962f-2e1e4ad22f98.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/9c668bd2-85f6-464d-b366-611e84c6f372.png" group-title="Turkiye",360
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/0209d87d-bc28-48a5-b1c0-0354f27017b7.png" group-title="Turkiye",Teve 2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/0209d87d-bc28-48a5-b1c0-0354f27017b7.png" group-title="Turkiye",Teve 2
+https://streams.uzunmuhalefet.com/stream/44cff2e5-7871-40c8-b6d2-094572b4371a.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/faa06039-87f8-45f1-91b2-ace6449a742e.png" group-title="Turkiye",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/faa06039-87f8-45f1-91b2-ace6449a742e.png" group-title="Turkiye",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/c54ad35b-cc2f-4a9b-bfd0-ae1afee9c763.png" group-title="Turkiye",A2
+https://streams.uzunmuhalefet.com/stream/cd13382a-cd53-46b1-964a-928bdf4e63e7.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/c54ad35b-cc2f-4a9b-bfd0-ae1afee9c763.png" group-title="Turkiye",A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/a/a6/20191109190807%2124_TV_logosu.png" group-title="Turkiye",24 TV
+https://streams.uzunmuhalefet.com/stream/35b6fa6f-7915-4303-8198-30c2d7b82929.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/a/a6/20191109190807%2124_TV_logosu.png" group-title="Turkiye",24 TV
+https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/6ac77b6a-6e58-49e8-8e76-bc57fdbbd13f.png" group-title="Turkiye",CNN TURK
+https://streams.uzunmuhalefet.com/stream/b9cb7e10-ef07-4379-ab36-039286fcd8f8.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/6ac77b6a-6e58-49e8-8e76-bc57fdbbd13f.png" group-title="Turkiye",CNN TURK
+http://104.238.23.182/yt1/s/cnnturk.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/71dca388-e7d8-46c0-9b28-439b954a7613.png" group-title="Turkiye",NTV
+https://streams.uzunmuhalefet.com/stream/f27d4ced-d7e4-4d63-95b4-c47302cad618.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/71dca388-e7d8-46c0-9b28-439b954a7613.png" group-title="Turkiye",NTV
+http://104.238.23.182/yt1/s/ntv.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8e701547-6beb-4553-a41e-815dd5e03b93.png" group-title="Turkiye",TRT Haber
+https://streams.uzunmuhalefet.com/stream/aa1ae31d-1d61-44b2-b675-b74e3ff5c7fc.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/8e701547-6beb-4553-a41e-815dd5e03b93.png" group-title="Turkiye",TRT Haber
+http://104.238.23.182/yt1/s/trthaber.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/tabii-logo-png_seeklogo-481975.png" group-title="Turkiye",Tabii Tv
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+#EXTINF:-1 tvg-logo="" group-title="Turkiye",
+
+
+
+##########Sport###########
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/archive/0/04/20200227202418%21CBC_Sport_TV_loqo.png" group-title="Sport",CBC Sport
+http://gr.seetv.cc/play/434/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/archive/0/04/20200227202418%21CBC_Sport_TV_loqo.png" group-title="Sport",CBC Sport
+https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8(yedek)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/8/88/%C4%B0dman_Az%C9%99rbaycan_TV_loqo_%282019-h.h.%29.png" group-title="Sport",Idman Tv
+http://str.yodacdn.net/idmantele/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/8/88/%C4%B0dman_Az%C9%99rbaycan_TV_loqo_%282019-h.h.%29.png" group-title="Sport",Idman Tv (yedek)
+https://str.yodacdn.net/idmantele/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 1
+https://corestream.ronaldovurdu.help//hls/bein-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 1 (yedek)
+https://dga1op10s1u3leo.f6a7d976d724df.click/live/selcukobs1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 1 (yedek2)
+http://146.59.93.251/10422/index.m3u8?token=74F13A6D9308
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein Sport 1 (yedek3)
+https://andro.okan11gote12sokan.cfd/checklist/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein Sport 1 (yedek4)
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 2
+https://corestream.ronaldovurdu.help//hls/bein-sports-2.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 2(yedek)
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sport",Bein sport 3
+https://corestream.ronaldovurdu.help//hls/bein-sports-3.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2021/06/TRT-Spor-Yildiz-Emblem.png" group-title="Sport",TRT Sport Yildiz HD TR
+http://gr.seetv.cc/play/5210/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Sport",Tivibu Spor
+https://andro.okan11gote12sokan.cfd/checklist/androstreamlivets1.m3u8
+#EXTINF:-1  group-title="Sport",SSpor
+
+#EXTINF:-1  group-title="Sport",SSpor(yedek)
+
+#EXTINF:-1  group-title="Sport",SSpor(sadece mac zamani acilir)
+https://corestream.ronaldovurdu.help//hls/s-sport.m3u8
+#EXTINF:-1 tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/sporsmart.png" group-title="Sport",SmartSpor
+https://andro.1285837.xyz/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1  group-title="Sport",Mach Futbol
+https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
+#EXTINF:-1 tvg-logo="https://i.otzovik.com/objects/b/1100000/1092526.webp" group-title="Sport",Match! Futbol 1 HD
+http://gr.seetv.cc/play/54/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://i.otzovik.com/objects/b/1100000/1092526.webp" group-title="Sport",Match! Futbol 1 (yedek)
+http://gr.seetv.cc/play/260/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://futboltv.az/upload/tv/b_match-futbol-2-logo_20241027195138.png" group-title="Sport",Match! Futbol 2
+http://gr.seetv.cc/play/271/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://avatars.mds.yandex.net/get-ott/374297/2a00000181433b358542271f0a4bd65dd499/764x430" group-title="Sport",Match! Futbol 3 HD
+http://gr.seetv.cc/play/329/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Sport",TrSpor
+http://cdn-gzcspor.yayin.com.tr/gzcspor/gzcspor/chunklist_w1502507195.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+#EXTINF:-1 tvg-logo="" group-title="Sport",
+
+
+############Usaq Dunyasi########
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/f/fe/ARB_G%C3%BCn%C9%99%C5%9F_logo.png" group-title="Usaq Dunyasi",Arb Gunes
+http://149.255.152.199/arbgunes.m3u8?bandwidth=2096&e=1765721664&playlistlength=5&shift=0&sid=coder_52&token=4e40e90290ef5ce0e954d7862dc658b5&user=37076
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/f/fe/ARB_G%C3%BCn%C9%99%C5%9F_logo.png" group-title="Usaq Dunyasi",Arb Gunes(yedek)
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-gunes.m3u8
+#EXTINF:-1 tvg-logo="https://pofudukdijital.com/wp-content/uploads/2023/11/loogo.png" group-title="Usaq Dunyasi",Pofidix Kids
+http://104.238.23.182/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/ec9eb56f-cabd-4dd5-b0cf-d743e92a288b.png" group-title="Usaq Dunyasi",TRT Cocuk
+https://streams.uzunmuhalefet.com/stream/6ad16f63-33f5-45bd-9742-1b98a71ce6ed.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/98687328-412c-452d-a7ac-71fbbc329b5e.png" group-title="Usaq Dunyasi",TRT EBA
+https://streams.uzunmuhalefet.com/stream/3cad8cd6-f7b5-4a71-98ea-586e50109ca0.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/386b1c8d-7d83-47fe-a01c-528503cf8979.png" group-title="Usaq Dunyasi",TRT Diyanet Cocuk
+https://streams.uzunmuhalefet.com/stream/f0091bbb-4942-46ed-864b-2eb9d92d9869.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/7be5925e-181a-4c4c-96c0-9cd4ec14caea.png" group-title="Usaq Dunyasi",Minika Cocuk
+https://streams.uzunmuhalefet.com/stream/507ebfe3-0c78-4804-b3be-637e9b45f5a0.m3u8
+#EXTINF:-1 tvg-logo="https://assets.uzunmuhalefet.com/logos/789232b7-b727-4adf-a6e9-017b4e11606b.png" group-title="Usaq Dunyasi",Minika Go
+https://streams.uzunmuhalefet.com/stream/d22a7171-68af-48ad-bd70-b2b6912fcdec.m3u8
+#EXTINF:-1 tvg-logo="https://img.freepik.com/premium-vektor/cocuklar-icin-cocuk-cizgi-film-tv-logosu-renkli-vektor-cizimi-cocuk-favori-vektor-cizimi_911863-252.jpg" group-title="Usaq Dunyasi",Cizgi Film Tv
+https://streams.uzunmuhalefet.com/stream/f18c5afc-97bb-4790-b124-dd17c70b6217.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/f/f0/Niloya_logo.png" group-title="Usaq Dunyasi",niloya
+https://streams.uzunmuhalefet.com/stream/b46ec7d1-6a6d-44e8-a2eb-4c127f8ecc32.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+#EXTINF:-1 tvg-logo="" group-title="Usaq Dunyasi",
+
+########rus######
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/36/2/ntv-hd-logo-png_seeklogo-368604.png" group-title="Rusiya",NTV HD
+https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/36/2/ntv-hd-logo-png_seeklogo-368604.png" group-title="Rusiya",NTVHD
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://logo-teka.com/wp-content/uploads/2025/08/izvestia-icon-logo.png" group-title="Rusiya",Izvestiya Rus
+http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://logo-teka.com/wp-content/uploads/2025/08/izvestia-icon-logo.png" group-title="Rusiya",Izvestiya Ru
+http://gr.seetv.cc/play/3796/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/nn/neizvestnaya-rossiya-ru.png" group-title="Rusiya",Neizvestnaya Rossiya
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://toplogos.ru/images/logo-perviy-kanal-hd.png" group-title="Rusiya",Perviy Kanal HD
+https://edge4.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-logo="https://vits.tv/images/tvstation/russia/baykal-univer-tv.png" group-title="Rusiya",BAYKAL UNIVER Tv
+https://stream01.bgu.ru/1/1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.susu.ru/sites/default/files/styles/large/public/field/image/0_0.png?itok=T83Rri3e" group-title="Rusiya",YUURQU TV
+https://tvrlive.susu.ru/1800k/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/e/ee/%D0%9E%D0%A1%D0%9D_%D0%A2%D0%92_2022.jpg/revision/latest?cb=20230511102442&path-prefix=ru" group-title="Rusiya",OSN
+https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nIw7h67SNLkexZ9OXl3nan5GtTXJe1AIb-XQ-dKg9rkQs=s900-c-k-c0x00ffffff-no-rj" group-title="Rusiya",EXO TV 24
+http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Logo_Pro_TV_%282017%29.svg/2560px-Logo_Pro_TV_%282017%29.svg.png" group-title="Rusiya",TV Pro
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1 tvg-logo="https://reporter73.tv/wp-content/uploads/2019/04/logo.png" group-title="Rusiya",Reporter
+http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/35/2/ktk-logo-png_seeklogo-359439.png" group-title="Rusiya",KTK
+https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ramtv.ru/wp-content/uploads/2023/03/Logo-2023-1-e1679903866763.png" group-title="Rusiya",Ramenskoe Tv
+https://e10-ll.facecast.net/rtv/0.m3u8
+#EXTINF:-1 tvg-logo="https://logos.fandom.com/wiki/Belgorod_24?file=Questionmark24.webp" group-title="Rusiya",Belqorod 24
+https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/zNDu3lWzmuM6LIGy1D_0fiF-QmegQY2vUi3r7CB240LqqwFeSNl6LzHifyIE-2hTkZQ" group-title="Rusiya",12 KANAL (OMSK)
+https://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/Alpha_TV#/media/File:Alpha_TV_logo.svg" group-title="Rusiya",Alpha Cinema HD
+https://dvr3.vokkavideo.xyz/ALPHACINEMAHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/Alpha_TV#/media/File:Alpha_TV_logo.svg" group-title="Rusiya",Alpha Funny 
+https://dvr3.vokkavideo.xyz/ALPHAFUNNYHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/Alpha_TV#/media/File:Alpha_TV_logo.svg" group-title="Rusiya",Alpha Moretime
+https://dvr3.vokkavideo.xyz/ALPHAMORETIMEHD/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+ #EXTINF:-1 tvg-logo="" group-title="Rusiya",
+ #EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2022/08/23//2b3a36d6b5ad122598ce23f472f908ce-q-500x500.jpeg" group-title="Rusiya",Navo Uzbek
+https://stream9.itv.uz/t/siA46mjfFLT57GoS3R5hrw/e/1765569238/1008/tracks-v1a1/timeshift_rel-3239.m3u8 #EXTINF:-1 tvg-logo="" group-title="Rusiya",
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+#EXTINF:-1 tvg-logo="" group-title="Rusiya",
+
+
+
+
+
+
+
+###########kino turkce###########
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV AKSIYON HD
+http://65.108.239.207:80/sinemaaksiyon/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV AKSIYON 2 HD
+http://65.108.239.207:80/sinemaaksiyon2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV AILE HD
+http://65.108.239.207:80/sinemaaile/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV KOMEDI HD
+http://65.108.239.207:80/sinemakomedi/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV YERLI HD
+http://65.108.239.207:80/sinemayerli/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV YERLI 2 HD
+http://65.108.239.207:80/sinemayerli2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Sinema
+http://65.108.239.207:80/sinema/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Sinema2
+http://65.108.239.207:80/sinema2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SDM
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Film Screan
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Life Tv
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Deniz Postasi
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Tivi 6
+https://trn03.tulix.tv/gt-tivi6/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Cine 1
+https://live.artidijitalmedya.com/artidijital_cine1/cine1/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Play Tv
+https://ip100.radyotelekomtv.com:3784/stream/play.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",TV B
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Yansıma Sinema
+https://cdn4.yayin.com.tr/yansimasinematv/video.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SuperTurk TV
+http://75.119.144.48/SUPERTURK_TV_STREAM/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Taff Film
+https://raw.githubusercontent.com/UzunMuhalefet/yt-streams/refs/heads/main/TR/film/taff-pictures.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Turk Filmleri
+https://streams.uzunmuhalefet.com/stream/d008e6f1-1f45-4f60-ab98-350f79c359a1.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Kemal Sunal
+https://streams.uzunmuhalefet.com/stream/6d98fd2d-7f68-46b4-968a-fc4810fc041c.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Kemal sunal 2
+https://streams.uzunmuhalefet.com/stream/9d022de6-eb42-42fe-ae71-4728b1850a01.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Kemal Sunal 3
+https://streams.uzunmuhalefet.com/stream/a1c44406-1b5d-4366-abd3-7e829d391410.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN BOX OFFICE 1 HD
+http://65.108.239.207:80/box1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN BOX OFFICE 2 HD
+http://65.108.239.207:80/box2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN BOX OFFICE 3 HD
+http://65.108.239.207:80/box3/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN MOVIES ACTION HD
+http://65.108.239.207:80/bsaction1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN MOVIES FAMILY HD
+http://65.108.239.207:80/bsfamily/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN MOVIES PREMIER HD
+http://65.108.239.207:80/bspremier1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",BEIN MOVIES STARS HD
+http://65.108.239.207:80/bsstars/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV HD
+http://65.108.239.207:80/sinema/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV 2 HD
+http://65.108.239.207:80/sinema2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV 1001 HD
+http://65.108.239.207:80/sinema1001/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SINEMA TV 1002 HD
+http://65.108.239.207:80/sinema1002/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Pofidix Sinema
+http://5.178.103.239:82/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Eno Turk
+http://65.108.239.207:80/sinemayerli2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Eno Turk 1
+http://65.108.239.207:80/sinemayerli/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Fiber Box Yerli
+http://162.212.179.33:80/gin-trn09/gt-sinevizyon-3/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Film Box Yerli
+http://162.212.179.33:80/gin-trn09/gt-sinevizyon-2/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Rize Türk TV
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",SuperTurk TV
+http://75.119.144.48/SUPERTURK_TV_STREAM/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",isviçre Tv
+https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Cinema Turkce",Tv 4
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+
+
+#############kino rusca#############
+
+
+
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Kino HD
+http://gr.seetv.cc/play/488/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Kino Action HD
+http://gr.seetv.cc/play/490/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Kino Megahit HD
+http://gr.seetv.cc/play/492/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Kino Comedy HD
+http://gr.seetv.cc/play/493/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Kino World
+http://gr.seetv.cc/play/9987/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viasat Serial
+http://gr.seetv.cc/play/5001/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000
+http://gr.seetv.cc/play/306/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 HD
+http://gr.seetv.cc/play/82/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Action
+http://gr.seetv.cc/play/83/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Action HD
+http://gr.seetv.cc/play/487/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Новелла
+http://gr.seetv.cc/play/232/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Русское кино HD
+http://gr.seetv.cc/play/489/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Русское кино
+http://gr.seetv.cc/play/81/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju TV1000 Romantica
+http://gr.seetv.cc/play/7094/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju+ Serial HD
+http://gr.seetv.cc/play/9982/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju+ Comedy HD
+http://gr.seetv.cc/play/194/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Viju+ Megahit HD
+http://gr.seetv.cc/play/195/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca"Viju+ Premiere HD
+http://gr.seetv.cc/play/196/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Душевное HD
+http://gr.seetv.cc/play/370/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наше крутое HD
+http://gr.seetv.cc/play/369/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наше любимое HD
+http://gr.seetv.cc/play/499/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наше любимое кино UA
+http://gr.seetv.cc/play/6141/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наш Кинопоказ HD
+http://gr.seetv.cc/play/4475/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наше Мужское HD
+http://gr.seetv.cc/play/4777/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",KION Хит
+http://gr.seetv.cc/play/1654/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Хит HD
+http://gr.seetv.cc/play/4479/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Блокбастер HD
+http://gr.seetv.cc/play/4476/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Остросюжетное HD
+http://gr.seetv.cc/play/368/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Страшное HD
+http://gr.seetv.cc/play/371/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киноужас HD
+http://gr.seetv.cc/play/259/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Про Любовь HD
+http://gr.seetv.cc/play/4778/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Премиальное HD
+http://gr.seetv.cc/play/367/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинопремьера HD
+http://gr.seetv.cc/play/183/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Камеди HD
+http://gr.seetv.cc/play/4780/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинохит
+http://gr.seetv.cc/play/33/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносемья
+http://gr.seetv.cc/play/13/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносемья HD
+http://gr.seetv.cc/play/276/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносвидание
+http://gr.seetv.cc/play/11/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинокомедия
+http://gr.seetv.cc/play/3738/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Криминальное HD
+http://gr.seetv.cc/play/7308/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Шокирующее
+http://gr.seetv.cc/play/137/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Комедийное
+http://gr.seetv.cc/play/138/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кино без границ
+http://gr.seetv.cc/play/61/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Лавстори HD
+http://gr.seetv.cc/play/8227/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premium HD
+http://gr.seetv.cc/play/7145/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premiere HD
+http://gr.seetv.cc/play/7146/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",VHS HD
+http://gr.seetv.cc/play/1752/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Thriller HD
+http://gr.seetv.cc/play/1753/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",РуКино HD
+http://gr.seetv.cc/play/1754/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Serial HD
+http://gr.seetv.cc/play/1755/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Paradise HD
+http://gr.seetv.cc/play/1756/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Victory HD
+http://gr.seetv.cc/play/1757/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",USSR HD
+http://gr.seetv.cc/play/1758/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Paradox HD
+http://gr.seetv.cc/play/1759/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Insomnia HD
+http://gr.seetv.cc/play/1760/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",AMEDIA 1 HD
+http://gr.seetv.cc/play/629/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Amedia 1
+http://gr.seetv.cc/play/267/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Amedia 2
+http://gr.seetv.cc/play/261/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Amedia Hit
+http://gr.seetv.cc/play/632/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",AMEDIA Premium HD
+http://gr.seetv.cc/play/187/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Amedia premium
+http://gr.seetv.cc/play/630/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Fox Life HD
+http://gr.seetv.cc/play/179/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Fox Life
+http://gr.seetv.cc/play/94/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Fox HD
+http://gr.seetv.cc/play/178/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Fox
+http://gr.seetv.cc/play/95/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Epic Drama HD
+http://gr.seetv.cc/play/9983/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",.black
+http://gr.seetv.cc/play/235/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",.red SD
+http://gr.seetv.cc/play/85/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",.red HD
+http://gr.seetv.cc/play/292/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",.sci-fi
+http://gr.seetv.cc/play/102/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca", AMC
+http://gr.seetv.cc/play/9936/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premiere HD 1
+http://gr.seetv.cc/play/7096/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premiere HD 2
+http://gr.seetv.cc/play/7097/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premiere HD 3
+http://gr.seetv.cc/play/7098/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Premiere HD 4
+http://gr.seetv.cc/play/7099/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Bollywood HD
+http://gr.seetv.cc/play/283/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Hollywood HD
+http://gr.seetv.cc/play/176/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",TV XXI
+http://gr.seetv.cc/play/84/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Epic
+http://gr.seetv.cc/play/285/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Comedy Central
+http://gr.seetv.cc/play/181/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",НТВ Сериал
+http://gr.seetv.cc/play/784/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",НТВ Хит
+http://gr.seetv.cc/play/3781/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинопоказ
+http://gr.seetv.cc/play/129/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносат
+http://gr.seetv.cc/play/3670/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca"Кино ТВ HD
+http://gr.seetv.cc/play/381/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",NOW Series HD
+http://gr.seetv.cc/play/904/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Cine+ HD
+http://gr.seetv.cc/play/7996/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Cine+ Hit HD
+http://gr.seetv.cc/play/7995/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Cine+ Legend
+http://gr.seetv.cc/play/7993/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Твоє Кіно Хіт
+http://gr.seetv.cc/play/16/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Твоє Кіно Action
+http://gr.seetv.cc/play/28/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Твоє Кіно Relax
+http://gr.seetv.cc/play/48/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",4ever Theater HD
+http://gr.seetv.cc/play/7997/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",4ever Cinema HD
+http://gr.seetv.cc/play/7999/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",4ever Drama HD
+http://gr.seetv.cc/play/7998/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FilmUA Drama
+http://gr.seetv.cc/play/9937/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Kinowood
+http://gr.seetv.cc/play/5301/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",VHS-ка HD
+http://gr.seetv.cc/play/497/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",О!Кино
+http://gr.seetv.cc/play/498/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Plan B
+http://gr.seetv.cc/play/313/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киноджем 1 HD
+http://gr.seetv.cc/play/8846/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киноджем 2 HD
+http://gr.seetv.cc/play/8847/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",DetectiveJam
+http://gr.seetv.cc/play/7311/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FamilyJam
+http://gr.seetv.cc/play/7312/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Go3 Films
+http://gr.seetv.cc/play/7095/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FilmZone
+http://gr.seetv.cc/play/7092/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FilmZone Plus
+http://gr.seetv.cc/play/7093/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FilmBox
+http://gr.seetv.cc/play/3774/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",FilmBox Arthouse
+http://gr.seetv.cc/play/2614/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Дорама
+http://gr.seetv.cc/play/953/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca"Дорама HD
+http://gr.seetv.cc/play/8791/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Star Cinema HD
+http://gr.seetv.cc/play/9965/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Star Cinema
+http://gr.seetv.cc/play/9966/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Star Family HD
+http://gr.seetv.cc/play/9963/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносериал
+http://gr.seetv.cc/play/1834/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинодрама
+http://gr.seetv.cc/play/1835/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Семейное Кино
+http://gr.seetv.cc/play/1837/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Премиум Кино
+http://gr.seetv.cc/play/1838/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинобоевик
+http://gr.seetv.cc/play/1840/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Мировое Кино
+http://gr.seetv.cc/play/1839/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca"Романтичное HD
+http://gr.seetv.cc/play/9903/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Bolt HD
+http://gr.seetv.cc/play/1592/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Bolt HD Украина
+http://gr.seetv.cc/play/1674/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",KinoLiving HD
+http://gr.seetv.cc/play/2642/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Kinosweet
+http://gr.seetv.cc/play/6142/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Kino 1
+http://gr.seetv.cc/play/8787/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Kino 24
+http://gr.seetv.cc/play/257/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",ProKino
+http://gr.seetv.cc/play/1982/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Start World HD
+http://gr.seetv.cc/play/6158/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Start World
+http://gr.seetv.cc/play/126/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Start Air HD
+http://gr.seetv.cc/play/6157/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Start Air
+http://gr.seetv.cc/play/113/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Кинеко
+http://gr.seetv.cc/play/6155/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Родное кино
+http://gr.seetv.cc/play/12/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Дом Кино
+http://gr.seetv.cc/play/42/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Дом кино премиум HD
+http://gr.seetv.cc/play/931/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Еврокино
+http://gr.seetv.cc/play/96/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Русский роман
+http://gr.seetv.cc/play/172/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Русский Иллюзион
+http://gr.seetv.cc/play/201/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Мосфильм. Золотая коллекция
+http://gr.seetv.cc/play/9912/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Мосфильм HD
+http://gr.seetv.cc/play/4985/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Иллюзион +
+http://gr.seetv.cc/play/202/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Мужское кино
+http://gr.seetv.cc/play/209/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Наше новое кино
+http://gr.seetv.cc/play/35/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Trash TV
+http://gr.seetv.cc/play/4830/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Советское кино
+http://gr.seetv.cc/play/9926/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Победа
+http://gr.seetv.cc/play/3770/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",День Победы HD
+http://gr.seetv.cc/play/5745/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Комедия
+http://gr.seetv.cc/play/280/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Русский бестселлер
+http://gr.seetv.cc/play/281/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Русский детектив
+http://gr.seetv.cc/play/282/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киномикс
+http://gr.seetv.cc/play/167/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Киносерия
+http://gr.seetv.cc/play/208/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Любимое кино HD
+http://gr.seetv.cc/play/279/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Любимое кино
+http://gr.seetv.cc/play/342/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca"Мир сериала
+http://gr.seetv.cc/play/291/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Cinema
+http://gr.seetv.cc/play/223/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Timeless Dizi Channel
+http://gr.seetv.cc/play/511/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Индия
+http://gr.seetv.cc/play/245/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Индийское Кино
+http://gr.seetv.cc/play/62/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Феникс+ Кино
+http://gr.seetv.cc/play/204/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",ТВ3
+http://gr.seetv.cc/play/66/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",НСТ
+http://gr.seetv.cc/play/93/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Shot TV
+http://gr.seetv.cc/play/150/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Russian Extreme Ultra HD
+http://gr.seetv.cc/play/503/FB4F94DA00C3BE0/video.m3u8
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",
+
+#EXTINF:-1  tvg-logo="" group-title="Cinema Rusca",Ozbekce1 HD
+http://146.59.93.251/10243/index.m3u8?token=74F13A6D9308
